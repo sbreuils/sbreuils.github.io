@@ -1,0 +1,38 @@
+{
+  "updated_at": "2026-12-09",
+  "docs": [
+    {
+      "docType_s": "UNDEFINED",
+      "title_s": [
+        "Neural networks for spectral optimization"
+      ],
+      "authFullName_s": [
+        "Alexis de Villeroché",
+        "Beniamin Bogosel",
+        "Stéphane Breuils",
+        "Dorin Bucur",
+        "Jacques-Olivier Lachaud"
+      ],
+      "producedDate_s": "2026-09-28",
+      "uri_s": "https://arxiv.org/abs/2609.36047",
+      "arxivId_s": "2609.36047",
+      "source": "arXiv"
+    },
+    {
+      "docType_s": "UNDEFINED",
+      "title_s": [
+        "Efficient representation and manipulation of quadratic surfaces using Geometric Algebras"
+      ],
+      "authFullName_s": [
+        "Stéphane Breuils",
+        "Vincent Nozick",
+        "Laurent Fuchs",
+        "Akihiro Sugimoto"
+      ],
+      "producedDate_s": "2019-03-05",
+      "uri_s": "https://arxiv.org/abs/1903.02444",
+      "arxivId_s": "1903.02444",
+      "source": "arXiv"
+    }
+  ]
+}
