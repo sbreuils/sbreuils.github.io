@@ -5,7 +5,7 @@ author_profile: false
 ---
 
 ## Overview
-Here you can find some useful precomputed tables of bijective rotation approches. Approaches that require precomputed table are
+Here you can find some useful precomputed tables of bijective rotation approaches. Approaches that require precomputed table are
 - CBDR (Composition of Bijective Digitized Reflections)
 - OTC (Optimal Transport by Circles)
 
