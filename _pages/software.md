@@ -19,7 +19,7 @@ Mvec<double> circle = Sphere ^ K;// intersecting circle
 ```
 
 ### Tested algebras with references 
-All the the following algebras have their own plugin and code that you can use. 
+All the following algebras have their own plugin and code that you can use. 
 
 | Initials | CCGA | QCGA | DCGA | DPGA | CGA | STA | PGA |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|

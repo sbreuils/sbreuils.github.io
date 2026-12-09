@@ -3,7 +3,7 @@ title: "About"
 permalink: "index.html"
 ---
 
-I work as a Assistant Professor at the University of Savoie Mont-Blanc, France in the department of Mathematics. I worked previously under the supervision of Prof. [Akihiro Sugimoto](http://research.nii.ac.jp/~sugimoto/) at the [National Institute of Informatics](https://www.nii.ac.jp/en/), Tokyo, Japan. My PhD. defense held the 17th of December 2018. My PhD. advisors were [Vincent Nozick](http://www-igm.univ-mlv.fr/~vnozick/?lang=en) and [Laurent Fuchs](http://xlim-sic.labo.univ-poitiers.fr/fuchs/). The last version of my PhD. manuscript can be found [here](https://www.theses.fr/2018PESC1142.pdf). My research concerns Geometric Algebras (Clifford Algebras) implementation with applications for curves and surfaces representation and manipulation.  
+I work as an Assistant Professor at the University of Savoie Mont-Blanc, France in the department of Mathematics. I worked previously under the supervision of Prof. [Akihiro Sugimoto](http://research.nii.ac.jp/~sugimoto/) at the [National Institute of Informatics](https://www.nii.ac.jp/en/), Tokyo, Japan. My PhD. defense held the 17th of December 2018. My PhD. advisors were [Vincent Nozick](http://www-igm.univ-mlv.fr/~vnozick/?lang=en) and [Laurent Fuchs](http://xlim-sic.labo.univ-poitiers.fr/fuchs/). The last version of my PhD. manuscript can be found [here](https://www.theses.fr/2018PESC1142.pdf). My research concerns Geometric Algebras (Clifford Algebras) implementation with applications for curves and surfaces representation and manipulation.  
 
 
 ## Collaborations
